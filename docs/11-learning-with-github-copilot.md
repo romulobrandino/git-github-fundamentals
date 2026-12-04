@@ -165,7 +165,8 @@ Validate against:
 
 - `git help <command>`
 - [Git documentation](https://git-scm.com/doc)
-- [GitHub documentation](https://docs.github.com/)
+- [GitHub Copilot product page](https://github.com/features/copilot)
+- [GitHub Copilot documentation](https://docs.github.com/copilot)
 - Repository contribution and security policies
 - A test repository when practicing risky operations
 
