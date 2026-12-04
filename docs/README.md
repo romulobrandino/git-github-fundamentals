@@ -14,6 +14,7 @@ Follow the lessons in order if this is your first time using Git.
 | 8 | [Best Practices](08-best-practices.md) |
 | 9 | [Common Problems](09-common-problems.md) |
 | 10 | [Glossary](10-glossary.md) |
+| 11 | [Learn with GitHub Copilot](11-learning-with-github-copilot.md) |
 
 Keep the [Cheat Sheet](cheat-sheet.md) available while practicing.
 

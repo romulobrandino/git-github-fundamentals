@@ -32,7 +32,8 @@ Install -> Configure identity -> Sign in -> Clone
 8. [Best Practices](docs/08-best-practices.md)
 9. [Common Problems](docs/09-common-problems.md)
 10. [Glossary](docs/10-glossary.md)
-11. [Cheat Sheet](docs/cheat-sheet.md)
+11. [Learn with GitHub Copilot](docs/11-learning-with-github-copilot.md)
+12. [Cheat Sheet](docs/cheat-sheet.md)
 
 The [documentation index](docs/README.md) provides another way to navigate the
 guide.
@@ -51,6 +52,37 @@ Examples use PowerShell unless otherwise stated.
 Never commit passwords, personal access tokens, private keys, connection
 strings, or other secrets. GitHub account passwords are not used for Git
 operations over HTTPS.
+
+## Learn with GitHub Copilot
+
+GitHub Copilot can support your Git learning by explaining commands,
+interpreting errors, suggesting documentation, and helping you understand
+repository changes.
+
+Useful learning prompts include:
+
+- "Explain this `git status` output line by line."
+- "What is the difference between `git fetch` and `git pull`?"
+- "Show me a safe way to undo this change."
+- "Explain what this command will do before I run it."
+- "Review my staged changes and suggest a commit message."
+- "Translate this PowerShell command into Bash."
+
+GitHub Copilot complements Git knowledge; it does not replace it. Always review
+suggested commands, inspect changes with `git diff`, and understand destructive
+operations before running them.
+
+Never provide Copilot with passwords, tokens, private keys, customer data, or
+other confidential information.
+
+For organizations, GitHub Copilot can help accelerate developer onboarding,
+reduce time spent searching for commands and documentation, and provide
+contextual assistance throughout the software-development workflow. It works
+best alongside established Git practices, pull-request reviews, repository
+governance, and security controls.
+
+See [Learn with GitHub Copilot](docs/11-learning-with-github-copilot.md) for
+prompt patterns, practical exercises, and responsible-use guidance.
 
 ## Official References
 
