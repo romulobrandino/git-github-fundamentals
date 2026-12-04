@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: GitHub documentation
+    url: https://docs.github.com/
+    about: Review official GitHub product documentation.
+  - name: Git documentation
+    url: https://git-scm.com/doc
+    about: Review official Git reference documentation.
